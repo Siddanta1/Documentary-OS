@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "title": "The Lost City of Pompeii: The Day Vesuvius Buried a Roman World",
-  "total_duration_seconds": 1129.49,
+  "total_duration_seconds": 1210.7,
   "voice_performance": {
     "performance_intent": "A confident, naturally curious narrator explaining an extraordinary historical story to a friend.",
     "pacing_profile": "conversational",
@@ -9,7 +9,7 @@
     "pause_policy": "Brief natural pauses between sections and longer breathing room around major visual reveals. Do not rush the human-cost passages.",
     "sample_section_id": "1.1",
     "provider_notes": {
-      "provider_selection": "Not yet selected; retain the approved free/local constraint and do not invoke paid TTS."
+      "provider_selection": "Not yet selected; retain the approved free/local constraint and do not invoke paid paid TTS."
     }
   },
   "sections": [
@@ -18,7 +18,7 @@
       "label": "The silence",
       "text": "Imagine walking down a street where the shops are still there, the houses are still there, and even some of the decorations people put up thousands of years ago have survived.\n\nNow imagine finding out that the entire neighbourhood has been buried for centuries.\n\nWelcome to Pompeii.\n\nToday, it's one of the world's most famous archaeological sites. But before it became a destination for history lovers and curious tourists, it was simply a Roman town. People lived here, worked here, argued with their neighbours, bought food, went shopping, and probably complained about their local politicians.\n\nIn other words, pretty normal human behaviour.\n\nExcept that one day in 79 CE, a nearby volcano decided to make a rather permanent change to the neighbourhood.",
       "start_seconds": 0,
-      "end_seconds": 52.99,
+      "end_seconds": 57.89,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -32,8 +32,8 @@
       "id": "1.2",
       "label": "A moment suspended",
       "text": "Think about your own town for a moment. The restaurants, the markets, the busy roads, the people rushing to work. Nobody wakes up expecting their ordinary day to become a chapter in a history book.\n\nThe people of Pompeii didn't either.\n\nThey had homes to maintain, businesses to run, meals to prepare, and plans for the future. They weren't living in some ancient museum. They were living in a real city, with all the ordinary chaos that comes with it.\n\nAnd that's what makes Pompeii so fascinating. We're not just looking at old buildings. We're looking at the remains of people's everyday lives.",
-      "start_seconds": 52.99,
-      "end_seconds": 97.83,
+      "start_seconds": 57.89,
+      "end_seconds": 106.87,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -46,9 +46,9 @@
     {
       "id": "1.3",
       "label": "The question",
-      "text": "So how did an entire Roman town become buried beneath volcanic material? What happened to the people who lived there? And how did archaeologists manage to uncover so much of their world?\n\nTo understand that, we need to go back before the eruption — to a time when Pompeii was a busy town and Mount Vesuvius was just part of the scenery.\n\nA very important part of the scenery, as it turned out.\n\n## Chapter 2 — The World of Pompeii",
-      "start_seconds": 97.83,
-      "end_seconds": 131.96,
+      "text": "So how did an entire Roman town become buried beneath volcanic material? What happened to the people who lived there? And how did archaeologists manage to uncover so much of their world?\n\nTo understand that, we need to go back before the eruption — to a time when Pompeii was a busy town and Mount Vesuvius was just part of the scenery.\n\nA very important part of the scenery, as it turned out.",
+      "start_seconds": 106.87,
+      "end_seconds": 141.32,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -62,8 +62,8 @@
       "id": "2.1",
       "label": "A Roman town",
       "text": "Pompeii was located in southern Italy, near the Bay of Naples. Its position gave it access to fertile land, trade routes, and the wider Roman world.\n\nIt wasn't the capital of an empire, but it certainly wasn't some forgotten village either. Pompeii had public buildings, shops, homes, religious spaces, entertainment venues, and streets full of activity.\n\nBasically, it had most of the things you'd expect from a functioning town — just without smartphones, electricity, or people arguing about parking spaces online.\n\nIts remains give us a surprisingly detailed look at how Roman urban life actually worked.",
-      "start_seconds": 131.96,
-      "end_seconds": 173.37,
+      "start_seconds": 141.32,
+      "end_seconds": 186.55,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -77,8 +77,8 @@
       "id": "2.2",
       "label": "The public city",
       "text": "At the heart of Pompeii was the Forum, an important public space surrounded by buildings connected to civic, commercial, and religious life.\n\nThere were public baths, where people could wash, relax, and socialize. There were theatres and an amphitheatre for entertainment. Temples and shrines reflected the religious beliefs of the population.\n\nAnd yes, the Romans took their public entertainment seriously. The amphitheatre at Pompeii is among the oldest known examples of its kind in the Roman world.\n\nIt seems that even two thousand years ago, people were perfectly happy to spend an afternoon watching a spectacle instead of getting on with their responsibilities.\n\nSome things really don't change.",
-      "start_seconds": 173.37,
-      "end_seconds": 220.36,
+      "start_seconds": 186.55,
+      "end_seconds": 237.88,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -91,9 +91,9 @@
     {
       "id": "2.3",
       "label": "Behind the doors",
-      "text": "But the real character of Pompeii becomes clearer when we move away from the grand public buildings.\n\nSome homes were beautifully decorated, with painted walls, courtyards, gardens, and fountains. Others were much smaller and more practical. Shops and workshops opened directly onto the streets. Food businesses served people looking for a quick meal.\n\nThe city also reflected the inequalities of Roman society. Wealth and status made a considerable difference to the kind of home someone could afford and the life they could lead.\n\nSo Pompeii wasn't one uniform Roman experience. It was a collection of different lives, all sharing the same streets.\n\nAnd those streets are still there for us to explore.\n\n## Chapter 3 — The Mountain Above Them",
-      "start_seconds": 220.36,
-      "end_seconds": 271.63,
+      "text": "But the real character of Pompeii becomes clearer when we move away from the grand public buildings.\n\nSome homes were beautifully decorated, with painted walls, courtyards, gardens, and fountains. Others were much smaller and more practical. Shops and workshops opened directly onto the streets. Food businesses served people looking for a quick meal.\n\nThe city also reflected the inequalities of Roman society. Wealth and status made a considerable difference to the kind of home someone could afford and the life they could lead.\n\nSo Pompeii wasn't one uniform Roman experience. It was a collection of different lives, all sharing the same streets.\n\nAnd those streets are still there for us to explore.",
+      "start_seconds": 237.88,
+      "end_seconds": 291.07,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -107,8 +107,8 @@
       "id": "3.1",
       "label": "A familiar landscape",
       "text": "Overlooking the region was Mount Vesuvius.\n\nToday, we know it as one of the world's most famous volcanoes. But for the people living around it, it was part of the landscape they knew.\n\nThe surrounding region was fertile and supported agriculture and settlement. There was plenty of reason to live in the area.\n\nUnfortunately, the mountain had a rather serious geological secret.\n\nBeneath its familiar appearance was a volcanic system capable of producing an enormous explosive eruption.\n\nVesuvius wasn't exactly advertising this fact with a warning sign.",
-      "start_seconds": 271.63,
-      "end_seconds": 309.61,
+      "start_seconds": 291.07,
+      "end_seconds": 332.56,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -122,8 +122,8 @@
       "id": "3.2",
       "label": "What people could know",
       "text": "The ancient inhabitants didn't have modern volcano-monitoring equipment, geological surveys, or scientists explaining magma chambers on television.\n\nThey had their own observations, traditions, and experiences.\n\nEarthquakes were known in the region, and earlier seismic activity had damaged buildings. But experiencing earthquakes doesn't necessarily mean understanding what a major volcanic eruption might involve.\n\nToday, we can study Vesuvius using modern science. The people of Pompeii didn't have that advantage.\n\nThey had to interpret what was happening as it happened — and that would soon become a serious problem.",
-      "start_seconds": 309.61,
-      "end_seconds": 347.17,
+      "start_seconds": 332.56,
+      "end_seconds": 373.57,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -136,9 +136,9 @@
     {
       "id": "3.3",
       "label": "When exactly did it happen?",
-      "text": "There's something interesting about the eruption that you might not expect: historians and scientists have debated the exact date.\n\nThe traditional date is August 24, 79 CE, based largely on the account of Pliny the Younger.\n\nHowever, archaeological clues — including an inscription and evidence associated with the season — have led some researchers to suggest that the eruption happened in autumn instead.\n\nA 2026 geochronological study has argued that the available evidence still best supports the traditional August date.\n\nSo, was it August or autumn?\n\nThe honest answer is that the debate has been real, and the evidence has been interpreted in different ways. For this documentary, we'll explain the traditional date while acknowledging the alternative research.\n\nHistory doesn't always come with a neat calendar entry.\n\n## Chapter 4 — The Day the Mountain Changed",
-      "start_seconds": 347.17,
-      "end_seconds": 404.44,
+      "text": "There's something interesting about the eruption that you might not expect: historians and scientists have debated the exact date.\n\nThe traditional date is August 24, 79 CE, based largely on the account of Pliny the Younger.\n\nHowever, archaeological clues — including an inscription and evidence associated with the season — have led some researchers to suggest that the eruption happened in autumn instead.\n\nA 2026 geochronological study has argued that the available evidence still best supports the traditional August date.\n\nSo, was it August or autumn?\n\nThe honest answer is that the debate has been real, and the evidence has been interpreted in different ways. For this documentary, we'll explain the traditional date while acknowledging the alternative research.\n\nHistory doesn't always come with a neat calendar entry.",
+      "start_seconds": 373.57,
+      "end_seconds": 432.86,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -152,8 +152,8 @@
       "id": "4.1",
       "label": "An ordinary day becomes extraordinary",
       "text": "Then came the eruption.\n\nA massive column of volcanic material rose above Vesuvius, carrying ash, gas, and fragments of rock high into the atmosphere.\n\nFrom a distance, it must have been an extraordinary sight. The familiar mountain had suddenly become something entirely different.\n\nThe eruption column continued to grow, and material began falling back across the surrounding landscape.\n\nAnd this wasn't the kind of ash you casually brush off your car the next morning.",
-      "start_seconds": 404.44,
-      "end_seconds": 436.86,
+      "start_seconds": 432.86,
+      "end_seconds": 468.25,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -167,8 +167,8 @@
       "id": "4.2",
       "label": "The falling pumice",
       "text": "One of the main dangers was pumice — a light, porous volcanic rock that can accumulate in enormous quantities.\n\nAs pumice and ash fell, rooftops came under increasing pressure. Streets became harder to navigate. Visibility deteriorated, and the situation became increasingly difficult to understand.\n\nImagine trying to make an important decision while the sky is raining rocks and the roads are gradually disappearing.\n\nNot exactly an ideal afternoon.\n\nPeople had to decide whether to stay inside, seek shelter, leave town, or look for family members. And they had to make those decisions without knowing exactly what was coming next.",
-      "start_seconds": 436.86,
-      "end_seconds": 479.56,
+      "start_seconds": 468.25,
+      "end_seconds": 514.89,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -181,9 +181,9 @@
     {
       "id": "4.3",
       "label": "Choices under pressure",
-      "text": "Not everyone in Pompeii would have experienced the eruption in the same way.\n\nSome people may have left early. Others may have stayed to protect their homes or possessions, or because they were trying to find relatives.\n\nSome may have believed the danger would pass.\n\nWe cannot know the private thoughts of individual residents, and archaeology doesn't give us a complete record of every decision. But the physical evidence shows that people faced a rapidly changing emergency.\n\nThe important thing is not to imagine that everyone reacted in exactly the same way. They didn't have a shared plan, a warning system, or a convenient evacuation app.\n\nThey were ordinary people trying to understand an extraordinary situation.\n\n## Chapter 5 — A City Under Pressure",
-      "start_seconds": 479.56,
-      "end_seconds": 532.54,
+      "text": "Not everyone in Pompeii would have experienced the eruption in the same way.\n\nSome people may have left early. Others may have stayed to protect their homes or possessions, or because they were trying to find relatives.\n\nSome may have believed the danger would pass.\n\nWe cannot know the private thoughts of individual residents, and archaeology doesn't give us a complete record of every decision. But the physical evidence shows that people faced a rapidly changing emergency.\n\nThe important thing is not to imagine that everyone reacted in exactly the same way. They didn't have a shared plan, a warning system, or a convenient evacuation app.\n\nThey were ordinary people trying to understand an extraordinary situation.",
+      "start_seconds": 514.89,
+      "end_seconds": 569.96,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -197,8 +197,8 @@
       "id": "5.1",
       "label": "The burden above",
       "text": "As the eruption continued, pumice accumulated on rooftops and other structures.\n\nAnd while a single piece of pumice may be relatively light, thousands upon thousands of pieces piling up together are a different matter.\n\nRoofs could collapse. Debris could block streets. Buildings that had once provided shelter could become dangerous.\n\nThe city was becoming harder to move through, harder to recognize, and harder to escape.\n\nThe familiar streets of Pompeii were turning into a very different landscape.",
-      "start_seconds": 532.54,
-      "end_seconds": 566.24,
+      "start_seconds": 569.96,
+      "end_seconds": 606.76,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -212,8 +212,8 @@
       "id": "5.2",
       "label": "Beyond the falling ash",
       "text": "But the eruption wasn't finished.\n\nAs the eruption column changed and collapsed, hot mixtures of gas and volcanic particles moved across the landscape. These are known as pyroclastic currents.\n\nThey were extremely dangerous because of their heat, speed, and destructive force.\n\nThis is an important distinction: the eruption wasn't simply a matter of ash falling from the sky. Different volcanic processes created different dangers as the event progressed.\n\nAnd unlike a pile of pumice on a rooftop, a fast-moving pyroclastic current doesn't give you much time to reconsider your plans.",
-      "start_seconds": 566.24,
-      "end_seconds": 605.51,
+      "start_seconds": 606.76,
+      "end_seconds": 649.64,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -226,9 +226,9 @@
     {
       "id": "5.3",
       "label": "The human cost",
-      "text": "The archaeological record contains evidence of people who died during the disaster. But it doesn't give us a complete list of everyone who lived in Pompeii.\n\nWe don't know precisely how many people escaped, and estimates of the original population are uncertain.\n\nIt is likely that some residents managed to leave before the most destructive phases. Others did not.\n\nWhat we should avoid is the popular assumption that every single person in Pompeii died.\n\nThe disaster was devastating, but the evidence is more complicated than that.\n\nAnd behind every set of remains was a person who had lived an entire life before the eruption.\n\n## Chapter 6 — The Final Transformation",
-      "start_seconds": 605.51,
-      "end_seconds": 652.93,
+      "text": "The archaeological record contains evidence of people who died during the disaster. But it doesn't give us a complete list of everyone who lived in Pompeii.\n\nWe don't know precisely how many people escaped, and estimates of the original population are uncertain.\n\nIt is likely that some residents managed to leave before the most destructive phases. Others did not.\n\nWhat we should avoid is the popular assumption that every single person in Pompeii died.\n\nThe disaster was devastating, but the evidence is more complicated than that.\n\nAnd behind every set of remains was a person who had lived an entire life before the eruption.",
+      "start_seconds": 649.64,
+      "end_seconds": 699.09,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -242,8 +242,8 @@
       "id": "6.1",
       "label": "Buried, not erased",
       "text": "Pompeii was covered by volcanic deposits, but it wasn't simply transformed into one enormous block of stone.\n\nAsh and pumice accumulated over buildings, streets, and objects. Different materials settled in different ways. Some structures collapsed, while others remained protected beneath the deposits.\n\nOver time, the town became buried.\n\nAnd because so much material covered it, an extraordinary amount of evidence survived.\n\nIn a strange way, the eruption destroyed the city but also helped preserve parts of it.\n\nAn unfortunate preservation method, to say the least.",
-      "start_seconds": 652.93,
-      "end_seconds": 690.06,
+      "start_seconds": 699.09,
+      "end_seconds": 739.64,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -257,8 +257,8 @@
       "id": "6.2",
       "label": "What survived",
       "text": "The remains of Pompeii contain far more than large buildings and monuments.\n\nWe can find painted walls, household objects, graffiti, pottery, tools, food remains, and details of how homes and businesses were organized.\n\nThese things help archaeologists understand what daily life was like.\n\nOf course, preservation is not perfect. Some materials decay, buildings collapse, and exposed archaeological remains face new environmental threats.\n\nWhat we see today isn't the entire city frozen exactly as it was in 79 CE.\n\nIt's a surviving record — and one that needs careful protection.",
-      "start_seconds": 690.06,
-      "end_seconds": 728.47,
+      "start_seconds": 739.64,
+      "end_seconds": 781.59,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -271,9 +271,9 @@
     {
       "id": "6.3",
       "label": "The famous plaster casts",
-      "text": "And then there are the plaster casts.\n\nYou've probably seen photographs of them: human-shaped forms preserved in dramatic positions.\n\nBut here's something worth clearing up. These aren't people who were turned into stone by lava.\n\nThe casts were created by filling cavities left in hardened volcanic deposits where organic material had decomposed. The plaster preserves the shape and position of the bodies that once occupied those spaces.\n\nIt's a remarkable archaeological technique, and it gives us a powerful connection to the people who died.\n\nBut the casts aren't perfect portraits or complete biographies. They're physical impressions that must be interpreted carefully.\n\n## Chapter 7 — The Last Hours",
-      "start_seconds": 728.47,
-      "end_seconds": 774.6,
+      "text": "And then there are the plaster casts.\n\nYou've probably seen photographs of them: human-shaped forms preserved in dramatic positions.\n\nBut here's something worth clearing up. These aren't people who were turned into stone by lava.\n\nThe casts were created by filling cavities left in hardened volcanic deposits where organic material had decomposed. The plaster preserves the shape and position of the bodies that once occupied those spaces.\n\nIt's a remarkable archaeological technique, and it gives us a powerful connection to the people who died.\n\nBut the casts aren't perfect portraits or complete biographies. They're physical impressions that must be interpreted carefully.",
+      "start_seconds": 781.59,
+      "end_seconds": 829.63,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -287,8 +287,8 @@
       "id": "7.1",
       "label": "Putting the story together",
       "text": "So how do we actually know what happened during the eruption?\n\nArchaeologists study the volcanic deposits, damaged buildings, objects, human remains, and the arrangement of material across the site.\n\nHistorians also study ancient written accounts.\n\nOne of the most important is the account of Pliny the Younger, who described the eruption from a distance. His letters provide valuable information, but they aren't a complete eyewitness diary of what happened inside Pompeii.\n\nThat's where archaeology becomes essential.\n\nThink of it like solving a mystery with thousands of pieces of evidence — except the crime scene is an entire Roman town, and the main suspect is a volcano.",
-      "start_seconds": 774.6,
-      "end_seconds": 820.3,
+      "start_seconds": 829.63,
+      "end_seconds": 879.55,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -302,8 +302,8 @@
       "id": "7.2",
       "label": "The people behind the remains",
       "text": "Modern research has also shown how easily archaeologists can make assumptions.\n\nA 2024 ancient-DNA study of human remains from Pompeii challenged earlier interpretations about the sex and relationships of some individuals.\n\nIn other words, even when something appears obvious from the archaeological evidence, new scientific methods can reveal a very different story.\n\nThat's one of the most exciting things about archaeology: the discoveries don't necessarily stop when the excavation ends.\n\nSometimes the evidence has been sitting in front of us for centuries. We just needed better tools to understand it.",
-      "start_seconds": 820.3,
-      "end_seconds": 859.57,
+      "start_seconds": 879.55,
+      "end_seconds": 922.44,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -316,9 +316,9 @@
     {
       "id": "7.3",
       "label": "What we cannot know",
-      "text": "But there are limits.\n\nWe cannot recover every conversation, every decision, or every final thought. We cannot confidently give every victim a complete biography. And we cannot say exactly how many people escaped and what happened to every survivor.\n\nThat doesn't make the story less interesting.\n\nIn fact, being honest about what we don't know makes the things we do know much more meaningful.\n\nPompeii isn't a puzzle where every piece has been found. It's an ongoing investigation into a real community and a real catastrophe.\n\n## Chapter 8 — Rediscovery and the Work of Archaeology",
-      "start_seconds": 859.57,
-      "end_seconds": 900.56,
+      "text": "But there are limits.\n\nWe cannot recover every conversation, every decision, or every final thought. We cannot confidently give every victim a complete biography. And we cannot say exactly how many people escaped and what happened to every survivor.\n\nThat doesn't make the story less interesting.\n\nIn fact, being honest about what we don't know makes the things we do know much more meaningful.\n\nPompeii isn't a puzzle where every piece has been found. It's an ongoing investigation into a real community and a real catastrophe.",
+      "start_seconds": 922.44,
+      "end_seconds": 963.45,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -332,8 +332,8 @@
       "id": "8.1",
       "label": "A buried name",
       "text": "Pompeii remained buried for centuries, although knowledge of the ancient settlement didn't vanish completely.\n\nSystematic excavations began in the eighteenth century, bringing buildings, paintings, objects, and human remains into modern view.\n\nThe discoveries transformed the study of Roman life.\n\nFor the first time, scholars could investigate an entire ancient town in remarkable detail, rather than relying only on written accounts and scattered monuments.\n\nIt was like opening a history book and discovering that someone had left the illustrations, furniture, and half the shopping receipts inside.",
-      "start_seconds": 900.56,
-      "end_seconds": 937.69,
+      "start_seconds": 963.45,
+      "end_seconds": 1003.99,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -347,8 +347,8 @@
       "id": "8.2",
       "label": "Archaeology isn't just digging",
       "text": "But uncovering an ancient building is only one part of archaeology.\n\nResearchers must record where objects are found, study the surrounding layers, compare evidence, and protect fragile materials.\n\nA cooking vessel is interesting on its own. But where it was found, what was nearby, and how it was used can tell us much more.\n\nThat's why excavation takes time. Rushing through an archaeological site just to find more objects would risk destroying the very information researchers are trying to recover.\n\nSometimes the most important part of archaeology is knowing when not to dig.",
-      "start_seconds": 937.69,
-      "end_seconds": 978.24,
+      "start_seconds": 1003.99,
+      "end_seconds": 1048.29,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -361,9 +361,9 @@
     {
       "id": "8.3",
       "label": "A city still being studied",
-      "text": "And Pompeii is far from finished.\n\nNew excavations continue to reveal rooms, paintings, commercial spaces, and details of everyday life.\n\nScientific techniques are also allowing researchers to examine evidence in ways that weren't possible when the first excavations began.\n\nThe town isn't just a collection of old ruins waiting for tourists.\n\nIt's an active archaeological site, and new discoveries continue to change how we understand it.\n\n## Chapter 9 — The City That Remains",
-      "start_seconds": 978.24,
-      "end_seconds": 1009.8,
+      "text": "And Pompeii is far from finished.\n\nNew excavations continue to reveal rooms, paintings, commercial spaces, and details of everyday life.\n\nScientific techniques are also allowing researchers to examine evidence in ways that weren't possible when the first excavations began.\n\nThe town isn't just a collection of old ruins waiting for tourists.\n\nIt's an active archaeological site, and new discoveries continue to change how we understand it.",
+      "start_seconds": 1048.29,
+      "end_seconds": 1079.93,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -377,8 +377,8 @@
       "id": "9.1",
       "label": "More than a disaster",
       "text": "It's easy to remember Pompeii only through the eruption — the mountain, the ash, and the destruction.\n\nBut that would mean remembering an entire community only for the way it ended.\n\nPompeii was a place where people worked, cooked, traded, worshipped, entertained themselves, and built homes.\n\nIt had wealthy households and modest ones. It had public spaces, businesses, and neighbourhoods.\n\nThe eruption is what made Pompeii famous. But daily life is what makes it worth studying.",
-      "start_seconds": 1009.8,
-      "end_seconds": 1042.64,
+      "start_seconds": 1079.93,
+      "end_seconds": 1115.78,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -392,8 +392,8 @@
       "id": "9.2",
       "label": "What the ruins teach us",
       "text": "The ruins remind us that history isn't only about emperors, armies, and grand monuments.\n\nIt's also about ordinary people and the things they leave behind.\n\nA painted wall, a shop counter, a cooking pot, or a message scratched into plaster can tell us something about a person who lived two thousand years ago.\n\nAnd perhaps that's the most remarkable thing about Pompeii.\n\nDespite the enormous amount of time that has passed, some parts of the city still feel strangely familiar.\n\nPeople had homes to decorate, food to prepare, work to do, and neighbours to deal with.\n\nSomewhere, there was probably even someone who thought the person next door was incredibly annoying.",
-      "start_seconds": 1042.64,
-      "end_seconds": 1090.91,
+      "start_seconds": 1115.78,
+      "end_seconds": 1168.51,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -406,9 +406,9 @@
     {
       "id": "9.3",
       "label": "The final image",
-      "text": "Mount Vesuvius is still there. The streets of Pompeii are still there. And visitors continue to walk through a town whose inhabitants could never have imagined how closely the future would examine their lives.\n\nPompeii wasn't preserved for us. It was buried by a catastrophe.\n\nYet beneath the volcanic deposits, an extraordinary record of human life survived.\n\nNot a perfect record. Not a complete one. But enough to remind us that this wasn't always a place of ruins.\n\nIt was once a living city.\n\nAnd that's the Pompeii worth remembering.\n\n---",
-      "start_seconds": 1090.91,
-      "end_seconds": 1129.49,
+      "text": "Mount Vesuvius is still there. The streets of Pompeii are still there. And visitors continue to walk through a town whose inhabitants could never have imagined how closely the future would examine their lives.\n\nPompeii wasn't preserved for us. It was buried by a catastrophe.\n\nYet beneath the volcanic deposits, an extraordinary record of human life survived.\n\nNot a perfect record. Not a complete one. But enough to remind us that this wasn't always a place of ruins.\n\nIt was once a living city.\n\nAnd that's the Pompeii worth remembering.",
+      "start_seconds": 1168.51,
+      "end_seconds": 1210.7,
       "speaker_directions": "Conversational, curious, naturally paced; light dry humour only where appropriate. Never flippant about victims.",
       "delivery_cues": {
         "pace": "conversational",
@@ -422,9 +422,9 @@
   "metadata": {
     "source_markdown": "projects/pompeii-documentary/artifacts/script.md",
     "source_draft": "Revised script draft 1.1",
-    "narration_word_count": 2593,
-    "estimated_pace_wpm": 140,
-    "timing_method": "Estimated from section word counts at 140 WPM, with 0.7-second inter-section pauses; recalibrate to recorded narration.",
+    "narration_word_count": 2544,
+    "estimated_pace_wpm": 128,
+    "timing_method": "Estimated from narration-only section word counts at 128 words per minute, with 0.7-second inter-section pauses; recalibrate to recorded narration.",
     "exact_wording_preserved": true
   }
 }
