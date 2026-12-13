@@ -1,0 +1,1227 @@
+{
+  "version": "1.0",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "type": "broll",
+      "description": "Excavated Pompeian street with intact doorways, shop fronts, and faded wall decoration.",
+      "start_seconds": 0,
+      "end_seconds": 57.89,
+      "script_section_id": "1.1",
+      "framing": "Wide establishing frame with a distinct evidence insert.",
+      "movement": "Slow dolly in",
+      "transition_in": "Fade from black",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "establishing",
+        "camera_movement": "dolly_in",
+        "lens_mm": 35,
+        "lighting_key": "natural",
+        "depth_of_field": "deep",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "The opening makes the city tangible through surviving streets rather than spectacle.",
+      "narrative_role": "establish_context",
+      "information_role": "The opening makes the city tangible through surviving streets rather than spectacle.",
+      "hero_moment": true,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "archaeological street footage",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "type": "generated",
+      "description": "Historically grounded street-level reconstruction of a Pompeian neighbourhood before 79 CE, with shops and distant everyday activity.",
+      "start_seconds": 57.89,
+      "end_seconds": 106.87,
+      "script_section_id": "1.2",
+      "framing": "Wide establishing frame with a distinct evidence insert.",
+      "movement": "Static observational frame",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "establishing",
+        "camera_movement": "static",
+        "lens_mm": 35,
+        "lighting_key": "natural",
+        "depth_of_field": "deep",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Shows Pompeii as a lived-in town, not a museum or disaster set.",
+      "narrative_role": "emotional_beat",
+      "information_role": "Shows Pompeii as a lived-in town, not a museum or disaster set.",
+      "hero_moment": true,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "image",
+          "description": "pre-eruption Pompeii reconstruction",
+          "source": "provided"
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "type": "animation",
+      "description": "Geographic map locating Pompeii, the Bay of Naples, and Mount Vesuvius in southern Italy.",
+      "start_seconds": 106.87,
+      "end_seconds": 141.32,
+      "script_section_id": "1.3",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Lateral tracking",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "tracking_right",
+        "lens_mm": 85,
+        "lighting_key": "natural",
+        "depth_of_field": "shallow",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Establishes the geographic question and the ancient setting.",
+      "narrative_role": "deliver_payload",
+      "information_role": "Establishes the geographic question and the ancient setting.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "diagram",
+          "description": "regional map",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "type": "broll",
+      "description": "Wide archaeological view of Pompeii's urban grid beside the Bay of Naples and the Campanian landscape.",
+      "start_seconds": 141.32,
+      "end_seconds": 186.55,
+      "script_section_id": "2.1",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Restrained pan",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "wide",
+        "camera_movement": "pan_left",
+        "lens_mm": 24,
+        "lighting_key": "natural",
+        "depth_of_field": "deep",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Shows the town's geographic and economic setting.",
+      "narrative_role": "establish_context",
+      "information_role": "Shows the town's geographic and economic setting.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "Pompeii site and landscape footage",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "type": "broll",
+      "description": "The Forum, public baths, theatres, and amphitheatre shown through real site imagery and archival photographs.",
+      "start_seconds": 186.55,
+      "end_seconds": 237.88,
+      "script_section_id": "2.2",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Slow dolly in",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "dolly_in",
+        "lens_mm": 50,
+        "lighting_key": "natural",
+        "depth_of_field": "deep",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Makes the public institutions of Roman urban life concrete.",
+      "narrative_role": "deliver_payload",
+      "information_role": "Makes the public institutions of Roman urban life concrete.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "public buildings",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "type": "generated",
+      "description": "Roman house interior with painted walls, courtyard light, domestic objects, and a shop opening onto the street.",
+      "start_seconds": 237.88,
+      "end_seconds": 291.07,
+      "script_section_id": "2.3",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Static observational frame",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "static",
+        "lens_mm": 85,
+        "lighting_key": "natural",
+        "depth_of_field": "shallow",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Contrasts domestic spaces and commercial life without implying one uniform Roman experience.",
+      "narrative_role": "evidence",
+      "information_role": "Contrasts domestic spaces and commercial life without implying one uniform Roman experience.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "image",
+          "description": "Roman house interior reconstruction",
+          "source": "provided"
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "type": "broll",
+      "description": "Mount Vesuvius rising above the Bay of Naples, framed against surrounding settlements and cultivated slopes.",
+      "start_seconds": 291.07,
+      "end_seconds": 332.56,
+      "script_section_id": "3.1",
+      "framing": "Wide establishing frame with a distinct evidence insert.",
+      "movement": "Lateral tracking",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "establishing",
+        "camera_movement": "tracking_right",
+        "lens_mm": 35,
+        "lighting_key": "natural",
+        "depth_of_field": "deep",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Introduces the mountain as familiar geography before revealing its geological power.",
+      "narrative_role": "establish_context",
+      "information_role": "Introduces the mountain as familiar geography before revealing its geological power.",
+      "hero_moment": true,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "Vesuvius landscape footage",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "type": "broll",
+      "description": "Roman masonry and repaired structures in the Pompeii region, paired with archaeological evidence of earthquake damage.",
+      "start_seconds": 332.56,
+      "end_seconds": 373.57,
+      "script_section_id": "3.2",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Restrained pan",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "pan_left",
+        "lens_mm": 50,
+        "lighting_key": "natural",
+        "depth_of_field": "deep",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Shows regional seismic experience without implying residents understood the coming eruption.",
+      "narrative_role": "evidence",
+      "information_role": "Shows regional seismic experience without implying residents understood the coming eruption.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "earthquake evidence",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_09",
+      "type": "diagram",
+      "description": "A restrained two-date timeline showing the traditional August 24, 79 CE date and the autumn alternative, with evidence types separated.",
+      "start_seconds": 373.57,
+      "end_seconds": 432.86,
+      "script_section_id": "3.3",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Slow dolly in",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "dolly_in",
+        "lens_mm": 85,
+        "lighting_key": "natural",
+        "depth_of_field": "shallow",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Communicates the dating debate without presenting a disputed interpretation as settled.",
+      "narrative_role": "comparison",
+      "information_role": "Communicates the dating debate without presenting a disputed interpretation as settled.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "diagram",
+          "description": "eruption date timeline",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "scene_10",
+      "type": "generated",
+      "description": "Historically grounded reconstruction of the Plinian eruption column above Vesuvius, viewed from a distant vantage.",
+      "start_seconds": 432.86,
+      "end_seconds": 468.25,
+      "script_section_id": "4.1",
+      "framing": "Wide establishing frame with a distinct evidence insert.",
+      "movement": "Static observational frame",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "establishing",
+        "camera_movement": "static",
+        "lens_mm": 35,
+        "lighting_key": "volumetric",
+        "depth_of_field": "deep",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "Visualizes eruption scale while keeping the reconstruction clearly illustrative.",
+      "narrative_role": "build_tension",
+      "information_role": "Visualizes eruption scale while keeping the reconstruction clearly illustrative.",
+      "hero_moment": true,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "image",
+          "description": "Plinian eruption reconstruction",
+          "source": "provided"
+        }
+      ]
+    },
+    {
+      "id": "scene_11",
+      "type": "broll",
+      "description": "Pumice stones and volcanic ash accumulating across a roofline, with close views of porous pumice and damaged structures.",
+      "start_seconds": 468.25,
+      "end_seconds": 514.89,
+      "script_section_id": "4.2",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Lateral tracking",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "tracking_right",
+        "lens_mm": 50,
+        "lighting_key": "volumetric",
+        "depth_of_field": "deep",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "Explains the first major physical danger through material evidence.",
+      "narrative_role": "deliver_payload",
+      "information_role": "Explains the first major physical danger through material evidence.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "pumice and roof evidence",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_12",
+      "type": "animation",
+      "description": "Overhead Pompeii map with streets gradually obscured by deposits; no imagined individual escape paths.",
+      "start_seconds": 514.89,
+      "end_seconds": 569.96,
+      "script_section_id": "4.3",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Restrained pan",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "pan_left",
+        "lens_mm": 85,
+        "lighting_key": "volumetric",
+        "depth_of_field": "shallow",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "Shows how movement became difficult without inventing residents' actions.",
+      "narrative_role": "build_tension",
+      "information_role": "Shows how movement became difficult without inventing residents' actions.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "diagram",
+          "description": "burial progression map",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "scene_13",
+      "type": "broll",
+      "description": "Collapsed roof timbers, fallen masonry, and pumice deposits documented at Pompeii.",
+      "start_seconds": 569.96,
+      "end_seconds": 606.76,
+      "script_section_id": "5.1",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Slow dolly in",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "wide",
+        "camera_movement": "dolly_in",
+        "lens_mm": 24,
+        "lighting_key": "volumetric",
+        "depth_of_field": "deep",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "Connects falling material to structural damage.",
+      "narrative_role": "evidence",
+      "information_role": "Connects falling material to structural damage.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "structural damage imagery",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_14",
+      "type": "diagram",
+      "description": "Scientific cross-section contrasting pumice fall with a pyroclastic current moving downslope from a collapsing eruption column.",
+      "start_seconds": 606.76,
+      "end_seconds": 649.64,
+      "script_section_id": "5.2",
+      "framing": "Wide establishing frame with a distinct evidence insert.",
+      "movement": "Static observational frame",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "establishing",
+        "camera_movement": "static",
+        "lens_mm": 35,
+        "lighting_key": "volumetric",
+        "depth_of_field": "deep",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "Clarifies the distinct processes and hazards of the eruption.",
+      "narrative_role": "deliver_payload",
+      "information_role": "Clarifies the distinct processes and hazards of the eruption.",
+      "hero_moment": true,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "diagram",
+          "description": "pyroclastic current diagram",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "scene_15",
+      "type": "broll",
+      "description": "Human remains and archaeological memorial context at Pompeii, framed respectfully without sensational close-ups.",
+      "start_seconds": 649.64,
+      "end_seconds": 699.09,
+      "script_section_id": "5.3",
+      "framing": "Wide establishing frame with a distinct evidence insert.",
+      "movement": "Lateral tracking",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "establishing",
+        "camera_movement": "tracking_right",
+        "lens_mm": 35,
+        "lighting_key": "volumetric",
+        "depth_of_field": "shallow",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "Acknowledges the human cost while preserving uncertainty about individual lives.",
+      "narrative_role": "emotional_beat",
+      "information_role": "Acknowledges the human cost while preserving uncertainty about individual lives.",
+      "hero_moment": true,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "human-cost archaeological evidence",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_16",
+      "type": "animation",
+      "description": "Layered geological cross-section showing buildings and streets progressively covered by ash and pumice.",
+      "start_seconds": 699.09,
+      "end_seconds": 739.64,
+      "script_section_id": "6.1",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Restrained pan",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "wide",
+        "camera_movement": "pan_left",
+        "lens_mm": 24,
+        "lighting_key": "natural",
+        "depth_of_field": "deep",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Explains burial and preservation as a sequence of physical layers.",
+      "narrative_role": "deliver_payload",
+      "information_role": "Explains burial and preservation as a sequence of physical layers.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "diagram",
+          "description": "burial stratigraphy",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "scene_17",
+      "type": "broll",
+      "description": "Painted walls, graffiti, pottery, tools, food remains, and household objects shown in archaeological context.",
+      "start_seconds": 739.64,
+      "end_seconds": 781.59,
+      "script_section_id": "6.2",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Slow dolly in",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "dolly_in",
+        "lens_mm": 50,
+        "lighting_key": "natural",
+        "depth_of_field": "deep",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Demonstrates the breadth and unevenness of what survived.",
+      "narrative_role": "evidence",
+      "information_role": "Demonstrates the breadth and unevenness of what survived.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "Pompeii artifacts",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_18",
+      "type": "diagram",
+      "description": "Plaster cast beside a cutaway showing a cavity left after organic material decomposed and later filled with plaster.",
+      "start_seconds": 781.59,
+      "end_seconds": 829.63,
+      "script_section_id": "6.3",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Static observational frame",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "static",
+        "lens_mm": 85,
+        "lighting_key": "natural",
+        "depth_of_field": "shallow",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Corrects the misconception that bodies were turned to stone by lava.",
+      "narrative_role": "deliver_payload",
+      "information_role": "Corrects the misconception that bodies were turned to stone by lava.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "diagram",
+          "description": "plaster cast process",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "scene_19",
+      "type": "broll",
+      "description": "Ancient manuscript material associated with Pliny the Younger, paired with a view across the Bay of Naples.",
+      "start_seconds": 829.63,
+      "end_seconds": 879.55,
+      "script_section_id": "7.1",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Lateral tracking",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "wide",
+        "camera_movement": "tracking_right",
+        "lens_mm": 24,
+        "lighting_key": "natural",
+        "depth_of_field": "deep",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Shows the relationship between written testimony and archaeological evidence.",
+      "narrative_role": "evidence",
+      "information_role": "Shows the relationship between written testimony and archaeological evidence.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "Pliny source material",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_20",
+      "type": "diagram",
+      "description": "An anonymized ancient-DNA research graphic and skeletal outline, without unsupported personal labels.",
+      "start_seconds": 879.55,
+      "end_seconds": 922.44,
+      "script_section_id": "7.2",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Restrained pan",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "pan_left",
+        "lens_mm": 50,
+        "lighting_key": "natural",
+        "depth_of_field": "deep",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Introduces the 2024 ancient-DNA study and how new methods can challenge earlier interpretations.",
+      "narrative_role": "deliver_payload",
+      "information_role": "Introduces the 2024 ancient-DNA study and how new methods can challenge earlier interpretations.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "diagram",
+          "description": "ancient DNA study graphic",
+          "source": "generate"
+        }
+      ]
+    },
+    {
+      "id": "scene_21",
+      "type": "broll",
+      "description": "Excavation layers, objects, and incomplete site records arranged to make unanswered questions visible.",
+      "start_seconds": 922.44,
+      "end_seconds": 963.45,
+      "script_section_id": "7.3",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Slow dolly in",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "dolly_in",
+        "lens_mm": 85,
+        "lighting_key": "natural",
+        "depth_of_field": "shallow",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Makes the limits of archaeological knowledge visible rather than filling gaps with invented scenes.",
+      "narrative_role": "resolution",
+      "information_role": "Makes the limits of archaeological knowledge visible rather than filling gaps with invented scenes.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "archaeological evidence montage",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_22",
+      "type": "broll",
+      "description": "Historic photographs of early excavations at Pompeii, followed by present-day views of the excavated streets.",
+      "start_seconds": 963.45,
+      "end_seconds": 1003.99,
+      "script_section_id": "8.1",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Static observational frame",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "wide",
+        "camera_movement": "static",
+        "lens_mm": 24,
+        "lighting_key": "natural",
+        "depth_of_field": "deep",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Shows rediscovery as a long process rather than a single dramatic moment.",
+      "narrative_role": "establish_context",
+      "information_role": "Shows rediscovery as a long process rather than a single dramatic moment.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "excavation archive",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_23",
+      "type": "broll",
+      "description": "Archaeologist's hands recording a find, measuring a wall, and documenting stratigraphic layers.",
+      "start_seconds": 1003.99,
+      "end_seconds": 1048.29,
+      "script_section_id": "8.2",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Lateral tracking",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "tracking_right",
+        "lens_mm": 50,
+        "lighting_key": "natural",
+        "depth_of_field": "deep",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Explains archaeology as careful recording and interpretation, not simply digging.",
+      "narrative_role": "evidence",
+      "information_role": "Explains archaeology as careful recording and interpretation, not simply digging.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "archaeological fieldwork",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_24",
+      "type": "broll",
+      "description": "Present-day conservation team documenting wall paintings and stabilizing exposed structures at Pompeii.",
+      "start_seconds": 1048.29,
+      "end_seconds": 1079.93,
+      "script_section_id": "8.3",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Restrained pan",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "pan_left",
+        "lens_mm": 85,
+        "lighting_key": "natural",
+        "depth_of_field": "shallow",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "Shows Pompeii as an active archaeological and conservation site.",
+      "narrative_role": "resolution",
+      "information_role": "Shows Pompeii as an active archaeological and conservation site.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "Pompeii conservation footage",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_25",
+      "type": "broll",
+      "description": "Broad view across Pompeii's streets and neighbourhood blocks, intercut with the approved street-life reconstruction.",
+      "start_seconds": 1079.93,
+      "end_seconds": 1115.78,
+      "script_section_id": "9.1",
+      "framing": "Wide establishing frame with a distinct evidence insert.",
+      "movement": "Slow dolly in",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "establishing",
+        "camera_movement": "dolly_in",
+        "lens_mm": 35,
+        "lighting_key": "golden_hour",
+        "depth_of_field": "deep",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "Returns the story from the eruption to the community that existed before it.",
+      "narrative_role": "emotional_beat",
+      "information_role": "Returns the story from the eruption to the community that existed before it.",
+      "hero_moment": true,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "street life reconstruction and site footage",
+          "source": "provided"
+        }
+      ]
+    },
+    {
+      "id": "scene_26",
+      "type": "broll",
+      "description": "Shop counter, painted wall, cooking vessel, and graffiti inscription, each grounded in a documented Pompeian find.",
+      "start_seconds": 1115.78,
+      "end_seconds": 1168.51,
+      "script_section_id": "9.2",
+      "framing": "Documentary coverage; vary scale between establishing views and evidence details.",
+      "movement": "Static observational frame",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Cut on visual or narration transition",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "static",
+        "lens_mm": 50,
+        "lighting_key": "golden_hour",
+        "depth_of_field": "deep",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "Re-centres ordinary life as the reason Pompeii matters.",
+      "narrative_role": "evidence",
+      "information_role": "Re-centres ordinary life as the reason Pompeii matters.",
+      "hero_moment": false,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "daily life objects",
+          "source": "source"
+        }
+      ]
+    },
+    {
+      "id": "scene_27",
+      "type": "broll",
+      "description": "Mount Vesuvius beyond the excavated streets of Pompeii in late light, ending on a wide view of the ancient city.",
+      "start_seconds": 1168.51,
+      "end_seconds": 1210.7,
+      "script_section_id": "9.3",
+      "framing": "Wide establishing frame with a distinct evidence insert.",
+      "movement": "Lateral tracking",
+      "transition_in": "Motivated cut or restrained dissolve",
+      "transition_out": "Slow fade to black",
+      "overlay_notes": "Maximum two concurrent support layers. Do not duplicate narration with decorative text.",
+      "shot_language": {
+        "shot_size": "establishing",
+        "camera_movement": "tracking_right",
+        "lens_mm": 35,
+        "lighting_key": "golden_hour",
+        "depth_of_field": "shallow",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "Leaves the viewer with the contrast between a living city, catastrophe, and surviving human record.",
+      "narrative_role": "resolution",
+      "information_role": "Leaves the viewer with the contrast between a living city, catastrophe, and surviving human record.",
+      "hero_moment": true,
+      "texture_keywords": [
+        "archaeological evidence",
+        "historical texture",
+        "restrained cinematic movement"
+      ],
+      "required_assets": [
+        {
+          "type": "video",
+          "description": "closing panorama",
+          "source": "source"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "pipeline": "hybrid",
+    "shape": "three-act",
+    "tone": "conversational",
+    "thematic_question": "How did an ordinary Roman city become buried, and what can its remains still tell us about the people who lived there?",
+    "target_duration_seconds": 1210.7,
+    "source_to_support_balance": "Evidence-led: real archaeological/site imagery and verified archival material remain the visual anchor; maps and diagrams clarify processes; AI reconstructions are limited to the four previously approved assets and essential gaps.",
+    "anchor_rules": [
+      "Prioritize real Pompeii site imagery, archaeological evidence, and verified archival material.",
+      "Clearly distinguish documented evidence from reconstruction and explanatory animation.",
+      "Do not invent victim dialogue, private thoughts, evacuation sequences, or identities."
+    ],
+    "support_rules": [
+      "Use maps for geography and volcanic processes.",
+      "Use diagrams only where source imagery cannot clearly explain the process.",
+      "Use the four existing AI reconstructions sparingly and label them as illustrative when needed.",
+      "Avoid repeating on-screen text that duplicates narration."
+    ],
+    "safe_zones": {
+      "master": "16:9, 1920x1080; keep labels and captions within the central 80% safe area.",
+      "captions": "Lower third with sufficient contrast; do not cover key archaeological evidence."
+    },
+    "variant_rules": "Only a 16:9 documentary master is planned. No vertical or square variants without a new decision.",
+    "overlay_density_limits": {
+      "max_concurrent_layers": 2,
+      "rule": "No more than two support overlays at once; prefer full-frame evidence or a single clear annotation."
+    },
+    "shot_level_plan": [
+      {
+        "scene_id": "scene_01",
+        "primary_visual": "Excavated Pompeian street with intact doorways, shop fronts, and faded wall decoration.",
+        "coverage": "archaeological street footage",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_02",
+        "primary_visual": "Historically grounded street-level reconstruction of a Pompeian neighbourhood before 79 CE, with shops and distant everyday activity.",
+        "coverage": "pre-eruption Pompeii reconstruction",
+        "source_status": "Previously generated; local file path and quality still require inspection."
+      },
+      {
+        "scene_id": "scene_03",
+        "primary_visual": "Geographic map locating Pompeii, the Bay of Naples, and Mount Vesuvius in southern Italy.",
+        "coverage": "regional map",
+        "source_status": "Create only if essential; prefer bespoke local vector/motion design."
+      },
+      {
+        "scene_id": "scene_04",
+        "primary_visual": "Wide archaeological view of Pompeii's urban grid beside the Bay of Naples and the Campanian landscape.",
+        "coverage": "Pompeii site and landscape footage",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_05",
+        "primary_visual": "The Forum, public baths, theatres, and amphitheatre shown through real site imagery and archival photographs.",
+        "coverage": "public buildings",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_06",
+        "primary_visual": "Roman house interior with painted walls, courtyard light, domestic objects, and a shop opening onto the street.",
+        "coverage": "Roman house interior reconstruction",
+        "source_status": "Previously generated; local file path and quality still require inspection."
+      },
+      {
+        "scene_id": "scene_07",
+        "primary_visual": "Mount Vesuvius rising above the Bay of Naples, framed against surrounding settlements and cultivated slopes.",
+        "coverage": "Vesuvius landscape footage",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_08",
+        "primary_visual": "Roman masonry and repaired structures in the Pompeii region, paired with archaeological evidence of earthquake damage.",
+        "coverage": "earthquake evidence",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_09",
+        "primary_visual": "A restrained two-date timeline showing the traditional August 24, 79 CE date and the autumn alternative, with evidence types separated.",
+        "coverage": "eruption date timeline",
+        "source_status": "Create only if essential; prefer bespoke local vector/motion design."
+      },
+      {
+        "scene_id": "scene_10",
+        "primary_visual": "Historically grounded reconstruction of the Plinian eruption column above Vesuvius, viewed from a distant vantage.",
+        "coverage": "Plinian eruption reconstruction",
+        "source_status": "Previously generated; local file path and quality still require inspection."
+      },
+      {
+        "scene_id": "scene_11",
+        "primary_visual": "Pumice stones and volcanic ash accumulating across a roofline, with close views of porous pumice and damaged structures.",
+        "coverage": "pumice and roof evidence",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_12",
+        "primary_visual": "Overhead Pompeii map with streets gradually obscured by deposits; no imagined individual escape paths.",
+        "coverage": "burial progression map",
+        "source_status": "Create only if essential; prefer bespoke local vector/motion design."
+      },
+      {
+        "scene_id": "scene_13",
+        "primary_visual": "Collapsed roof timbers, fallen masonry, and pumice deposits documented at Pompeii.",
+        "coverage": "structural damage imagery",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_14",
+        "primary_visual": "Scientific cross-section contrasting pumice fall with a pyroclastic current moving downslope from a collapsing eruption column.",
+        "coverage": "pyroclastic current diagram",
+        "source_status": "Create only if essential; prefer bespoke local vector/motion design."
+      },
+      {
+        "scene_id": "scene_15",
+        "primary_visual": "Human remains and archaeological memorial context at Pompeii, framed respectfully without sensational close-ups.",
+        "coverage": "human-cost archaeological evidence",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_16",
+        "primary_visual": "Layered geological cross-section showing buildings and streets progressively covered by ash and pumice.",
+        "coverage": "burial stratigraphy",
+        "source_status": "Create only if essential; prefer bespoke local vector/motion design."
+      },
+      {
+        "scene_id": "scene_17",
+        "primary_visual": "Painted walls, graffiti, pottery, tools, food remains, and household objects shown in archaeological context.",
+        "coverage": "Pompeii artifacts",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_18",
+        "primary_visual": "Plaster cast beside a cutaway showing a cavity left after organic material decomposed and later filled with plaster.",
+        "coverage": "plaster cast process",
+        "source_status": "Create only if essential; prefer bespoke local vector/motion design."
+      },
+      {
+        "scene_id": "scene_19",
+        "primary_visual": "Ancient manuscript material associated with Pliny the Younger, paired with a view across the Bay of Naples.",
+        "coverage": "Pliny source material",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_20",
+        "primary_visual": "An anonymized ancient-DNA research graphic and skeletal outline, without unsupported personal labels.",
+        "coverage": "ancient DNA study graphic",
+        "source_status": "Create only if essential; prefer bespoke local vector/motion design."
+      },
+      {
+        "scene_id": "scene_21",
+        "primary_visual": "Excavation layers, objects, and incomplete site records arranged to make unanswered questions visible.",
+        "coverage": "archaeological evidence montage",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_22",
+        "primary_visual": "Historic photographs of early excavations at Pompeii, followed by present-day views of the excavated streets.",
+        "coverage": "excavation archive",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_23",
+        "primary_visual": "Archaeologist's hands recording a find, measuring a wall, and documenting stratigraphic layers.",
+        "coverage": "archaeological fieldwork",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_24",
+        "primary_visual": "Present-day conservation team documenting wall paintings and stabilizing exposed structures at Pompeii.",
+        "coverage": "Pompeii conservation footage",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_25",
+        "primary_visual": "Broad view across Pompeii's streets and neighbourhood blocks, intercut with the approved street-life reconstruction.",
+        "coverage": "street life reconstruction and site footage",
+        "source_status": "Previously generated; local file path and quality still require inspection."
+      },
+      {
+        "scene_id": "scene_26",
+        "primary_visual": "Shop counter, painted wall, cooking vessel, and graffiti inscription, each grounded in a documented Pompeian find.",
+        "coverage": "daily life objects",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      },
+      {
+        "scene_id": "scene_27",
+        "primary_visual": "Mount Vesuvius beyond the excavated streets of Pompeii in late light, ending on a wide view of the ancient city.",
+        "coverage": "closing panorama",
+        "source_status": "Retrieve from free/open sources and verify provenance and license."
+      }
+    ],
+    "existing_generated_assets": [
+      {
+        "asset": "pre-eruption Pompeii",
+        "intended_scene": "scene_02",
+        "status": "Previously generated; local path and quality inspection required."
+      },
+      {
+        "asset": "Roman street life",
+        "intended_scene": "scene_25",
+        "status": "Previously generated; local path and quality inspection required."
+      },
+      {
+        "asset": "Plinian eruption",
+        "intended_scene": "scene_10",
+        "status": "Previously generated; local path and quality inspection required."
+      },
+      {
+        "asset": "Roman house interior",
+        "intended_scene": "scene_06",
+        "status": "Previously generated; local path and quality inspection required."
+      }
+    ],
+    "asset_gaps": [
+      "Verify the four existing generated files in the Codespace before reuse.",
+      "Retrieve historical and archaeological source imagery with provenance and license records.",
+      "Create only essential maps and scientific diagrams using bespoke local design."
+    ],
+    "narration_timing": "Section timings inherited from script.json; 128 WPM planning estimate with short pauses. Conform final cut to recorded narration.",
+    "composition_mode": "atelier",
+    "render_runtime": "remotion",
+    "production_constraint": "Free/local path only; no paid generation."
+  }
+}
