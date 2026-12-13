@@ -1,0 +1,129 @@
+{
+  "version": "1.0",
+  "project_id": "pompeii-documentary",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "idea",
+      "category": "concept_selection",
+      "subject": "Creative direction",
+      "options_considered": [
+        {
+          "option_id": "concept_a_hybrid_cinematic",
+          "label": "Concept A — hybrid cinematic",
+          "score": 1,
+          "reason": "User-approved blend of real historical evidence, limited reconstructions, maps, scientific diagrams, and cinematic motion."
+        }
+      ],
+      "selected": "concept_a_hybrid_cinematic",
+      "reason": "Preserves the approved direction and balances historical credibility with engaging visual storytelling.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "idea",
+      "category": "render_runtime_selection",
+      "subject": "Composition runtime",
+      "options_considered": [
+        {
+          "option_id": "remotion",
+          "label": "Remotion",
+          "score": 1,
+          "reason": "User-approved runtime for bespoke cinematic scenes and React-based motion design."
+        },
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames",
+          "score": 0.55,
+          "reason": "Alternative runtime considered; not selected for this production.",
+          "rejected_because": "Remotion was the user's approved choice."
+        }
+      ],
+      "selected": "remotion",
+      "reason": "Use the previously approved Remotion path; do not silently switch runtimes.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.98
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "idea",
+      "category": "composition_mode",
+      "subject": "Composition authoring mode",
+      "options_considered": [
+        {
+          "option_id": "atelier",
+          "label": "Atelier — bespoke composition",
+          "score": 1,
+          "reason": "User-approved hand-authored visual language for this hero documentary."
+        },
+        {
+          "option_id": "templated",
+          "label": "Templated composition",
+          "score": 0.2,
+          "reason": "Faster but less distinctive.",
+          "rejected_because": "The user approved Atelier."
+        }
+      ],
+      "selected": "atelier",
+      "reason": "Create project-specific scenes rather than assembling stock scene templates.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "idea",
+      "category": "budget_tradeoff",
+      "subject": "Generation and production budget",
+      "options_considered": [
+        {
+          "option_id": "free_local",
+          "label": "Free and local production path",
+          "score": 1,
+          "reason": "User-approved constraint; avoid paid generation."
+        },
+        {
+          "option_id": "paid_generation",
+          "label": "Paid generation services",
+          "score": 0,
+          "reason": "Could expand options but is outside the approved budget approach.",
+          "rejected_because": "User explicitly approved no paid generation."
+        }
+      ],
+      "selected": "free_local",
+      "reason": "Keep production within the approved free/local path; no paid generation.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "all",
+      "category": "approval_policy",
+      "subject": "Continuation and stage approvals",
+      "options_considered": [
+        {
+          "option_id": "continue_by_default",
+          "label": "Continue unless explicitly stopped",
+          "score": 1,
+          "reason": "User explicitly stated that every comment is permission to continue unless they say stop."
+        },
+        {
+          "option_id": "pause_for_each_gate",
+          "label": "Pause at every stage gate",
+          "score": 0.1,
+          "reason": "More interruptions; conflicts with the user's explicit continue-by-default instruction.",
+          "rejected_because": "The user pre-authorized continuation unless they explicitly stop or redirect."
+        }
+      ],
+      "selected": "continue_by_default",
+      "reason": "Treat the user's prior instruction as authorization to continue through stages, while surfacing meaningful decisions and blockers.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1
+    }
+  ]
+}
