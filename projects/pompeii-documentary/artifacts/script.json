@@ -9,7 +9,7 @@
     "pause_policy": "Brief natural pauses between sections and longer breathing room around major visual reveals. Do not rush the human-cost passages.",
     "sample_section_id": "1.1",
     "provider_notes": {
-      "provider_selection": "Not yet selected; retain the approved free/local constraint and do not invoke paid paid TTS."
+      "provider_selection": "Not yet selected; retain the approved free/local constraint and do not invoke paid TTS."
     }
   },
   "sections": [
