@@ -1,5 +1,7 @@
 import { Composition, CalculateMetadataFunction } from "remotion";
 import { Explainer, ExplainerProps } from "./Explainer";
+import { PompeiiDocumentary, calculatePompeiiMetadata } from "./PompeiiDocumentary";
+
 import {
   CinematicRenderer,
   calculateCinematicMetadata,
@@ -136,6 +138,16 @@ const calculateMetadata: CalculateMetadataFunction<ExplainerProps> = async ({
 export const Root: React.FC = () => {
   return (
     <>
+      <Composition
+        id="PompeiiDocumentary"
+        component={PompeiiDocumentary}
+        durationInFrames={30 * 60}
+        fps={30}
+        width={1920}
+        height={1080}
+        defaultProps={{ scenes: undefined }}
+        calculateMetadata={calculatePompeiiMetadata}
+      />
       <Composition
         id="Explainer"
         component={Explainer}
