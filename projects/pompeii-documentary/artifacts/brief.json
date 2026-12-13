@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "title": "The Lost City of Pompeii: The Day Vesuvius Buried a Roman World",
+  "hook": "Imagine walking down a street where the shops are still there, the houses are still there, and even some of the decorations people put up thousands of years ago have survived.",
+  "key_points": [
+    "Pompeii was a living Roman town with public spaces, homes, shops, and social inequalities.",
+    "Mount Vesuvius erupted in 79 CE; the exact date remains debated.",
+    "Pumice fall and later pyroclastic currents created different dangers.",
+    "The archaeological record is incomplete; not every resident is known to have died.",
+    "Plaster casts preserve cavities left by decomposed bodies, not bodies turned to stone by lava.",
+    "Excavation and modern scientific methods continue to change our understanding of Pompeii."
+  ],
+  "core_message": "Pompeii matters not only because of the catastrophe that buried it, but because the surviving evidence reveals the ordinary lives of a real Roman community.",
+  "tone": "Conversational, curious, lightly humorous, historically grounded, and respectful toward victims.",
+  "style": "Custom hybrid-cinematic documentary treatment: evidence-led historical imagery, restrained reconstruction, purposeful maps and scientific diagrams, and bespoke Remotion motion design.",
+  "target_audience": "General history audience; curious viewers without specialist archaeological knowledge.",
+  "target_platform": "generic",
+  "target_duration_seconds": 1129.49,
+  "reference_material": [
+    "projects/pompeii-documentary/artifacts/script.md",
+    "Previously generated visual assets: pre-eruption Pompeii, Roman street life, Plinian eruption, Roman house interior (files require local inspection and path confirmation)."
+  ],
+  "selected_angle": "Concept A — hybrid cinematic treatment",
+  "metadata": {
+    "pipeline": "hybrid",
+    "anchor_medium": "broll_footage",
+    "source_inventory": [
+      "Historical and archaeological site imagery / footage to be retrieved from free or open sources.",
+      "Previously generated visual assets: pre-eruption Pompeii, Roman street life, Plinian eruption, Roman house interior."
+    ],
+    "support_layers": [
+      "narration",
+      "archival and archaeological imagery",
+      "limited AI reconstructions",
+      "maps",
+      "scientific diagrams",
+      "captions",
+      "music and restrained sound design"
+    ],
+    "deliverable_mix": [
+      "16:9 documentary master"
+    ],
+    "fallback_policy": "Free and local production path only. No paid generation. Do not replace historically grounded footage with generic AI imagery without approval.",
+    "visual_accuracy": "Distinguish documented evidence, scholarly interpretation, and illustrative reconstruction. Do not invent victim dialogue or private thoughts.",
+    "narration_word_count": 2593,
+    "narration_pace_wpm": 140,
+    "estimated_duration_note": "Section timings are planning estimates at 140 words per minute plus brief inter-section pauses; final timing must be adjusted after voice recording."
+  }
+}
