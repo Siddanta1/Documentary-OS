@@ -15,7 +15,7 @@
   "style": "Custom hybrid-cinematic documentary treatment: evidence-led historical imagery, restrained reconstruction, purposeful maps and scientific diagrams, and bespoke Remotion motion design.",
   "target_audience": "General history audience; curious viewers without specialist archaeological knowledge.",
   "target_platform": "generic",
-  "target_duration_seconds": 1129.49,
+  "target_duration_seconds": 1210.7,
   "reference_material": [
     "projects/pompeii-documentary/artifacts/script.md",
     "Previously generated visual assets: pre-eruption Pompeii, Roman street life, Plinian eruption, Roman house interior (files require local inspection and path confirmation)."
@@ -42,8 +42,8 @@
     ],
     "fallback_policy": "Free and local production path only. No paid generation. Do not replace historically grounded footage with generic AI imagery without approval.",
     "visual_accuracy": "Distinguish documented evidence, scholarly interpretation, and illustrative reconstruction. Do not invent victim dialogue or private thoughts.",
-    "narration_word_count": 2593,
-    "narration_pace_wpm": 140,
-    "estimated_duration_note": "Section timings are planning estimates at 140 words per minute plus brief inter-section pauses; final timing must be adjusted after voice recording."
+    "narration_word_count": 2544,
+    "narration_pace_wpm": 128,
+    "estimated_duration_note": "Planning estimate based on narration-only section word counts at 128 words per minute plus brief inter-section pauses; recalibrate after recording."
   }
 }
