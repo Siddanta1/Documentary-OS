@@ -49,20 +49,27 @@ def main():
         cursor = end + (PAUSE if i < len(sections)-1 else 0.0)
 
     source = DATA_FILE.read_text(encoding="utf-8")
-    pattern = re.compile(r'\{\s*"id":\s*"([^"]+)"[\s\S]*?\n  \}', re.M)
+    # Scene objects in the TypeScript array end with a comma after the closing brace.
+    # Match each complete object independently, then update its timing fields.
+    pattern = re.compile(r'(?ms)^  \\{\\n.*?^  \\},?$')
     seen = set()
     def replace_scene(match):
-        scene_id = match.group(1)
+        block = match.group(0)
+        id_match = re.search(r'"id":\\s*"([^"]+)"', block)
+        if not id_match:
+            return block
+        scene_id = id_match.group(1)
         if scene_id not in timings:
-            return match.group(0)
+            return block
         start, end = timings[scene_id]
-        block = re.sub(r'"startSeconds":\s*[0-9.]+', f'"startSeconds": {start:.6f}', match.group(0), count=1)
-        block = re.sub(r'"endSeconds":\s*[0-9.]+', f'"endSeconds": {end:.6f}', block, count=1)
+        block = re.sub(r'"startSeconds":\\s*[0-9.]+', f'"startSeconds": {start:.6f}', block, count=1)
+        block = re.sub(r'"endSeconds":\\s*[0-9.]+', f'"endSeconds": {end:.6f}', block, count=1)
         seen.add(scene_id)
         return block
     updated = pattern.sub(replace_scene, source)
     if len(seen) != len(sections):
-        sys.exit(f"Only matched {len(seen)} scene blocks; refusing to write partial timings.")
+        missing = sorted(set(timings) - seen)
+        sys.exit(f"Only matched {len(seen)} scene blocks; missing: {missing}. Refusing to write partial timings.")
     updated = re.sub(r'export const POMPEII_DURATION_SECONDS = [0-9.]+;',
                      f'export const POMPEII_DURATION_SECONDS = {cursor:.6f};', updated)
     DATA_FILE.write_text(updated, encoding="utf-8")
