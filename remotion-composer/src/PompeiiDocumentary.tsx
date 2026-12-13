@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  AbsoluteFill, CalculateMetadataFunction, Sequence, interpolate, useCurrentFrame, useVideoConfig,
+  AbsoluteFill, Audio, CalculateMetadataFunction, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig,
 } from "remotion";
 import { POMPEII_SCENES, POMPEII_DURATION_SECONDS, PompeiiScene } from "./pompeii-data";
 
@@ -108,6 +108,7 @@ export const calculatePompeiiMetadata: CalculateMetadataFunction<PompeiiDocument
 
 export const PompeiiDocumentary: React.FC<PompeiiDocumentaryProps> = ({scenes=POMPEII_SCENES}) => (
   <AbsoluteFill style={{background:C.ink}}>
+    <Audio src={staticFile("audio/pompeii-narration.wav")} />
     {scenes.map(scene=><Sequence key={scene.id} from={Math.round(scene.startSeconds*30)} durationInFrames={Math.max(1,Math.round((scene.endSeconds-scene.startSeconds)*30))}>
       <VisualStage scene={scene}/>
     </Sequence>)}
