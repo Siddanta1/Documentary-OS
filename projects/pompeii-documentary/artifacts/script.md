@@ -240,7 +240,7 @@ And then there are the plaster casts.
 
 You've probably seen photographs of them: human-shaped forms preserved in dramatic positions.
 
-But here's something worth clearing up. These aren't people who were turned to stone by lava.
+But here's something worth clearing up. These aren't people who were turned into stone by lava.
 
 The casts were created by filling cavities left in hardened volcanic deposits where organic material had decomposed. The plaster preserves the shape and position of the bodies that once occupied those spaces.
 
