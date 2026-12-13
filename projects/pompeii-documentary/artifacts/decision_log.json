@@ -124,6 +124,39 @@
       "user_visible": true,
       "user_approved": true,
       "confidence": 1
+    },
+    {
+      "decision_id": "d-006",
+      "stage": "idea",
+      "category": "pipeline_selection",
+      "subject": "Production pipeline",
+      "options_considered": [
+        {
+          "option_id": "hybrid",
+          "label": "Hybrid documentary pipeline",
+          "score": 1,
+          "reason": "Best operational fit for the approved evidence-led treatment: real archaeological and archival material as the anchor, with limited reconstruction, maps, and diagrams as support."
+        },
+        {
+          "option_id": "documentary_montage",
+          "label": "Documentary montage pipeline",
+          "score": 0.65,
+          "reason": "Strong retrieval-first option, but less suited to the approved bespoke Remotion support composition.",
+          "rejected_because": "Hybrid better accommodates the approved support layers and bespoke composition."
+        },
+        {
+          "option_id": "cinematic",
+          "label": "Cinematic pipeline",
+          "score": 0.7,
+          "reason": "Strong mood-led workflow, but the approved treatment depends on a clear source/support balance.",
+          "rejected_because": "Hybrid's source/support quality gates fit the selected treatment more directly."
+        }
+      ],
+      "selected": "hybrid",
+      "reason": "Translate the user's approved hybrid-cinematic treatment into the pipeline that explicitly governs source/support balance and purposeful overlays.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
     }
   ]
 }
