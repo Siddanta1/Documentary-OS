@@ -4,7 +4,7 @@
 Run from the repository root:
   python3 sync-pompeii-timing.py
 
-The script expects 27 normalized section WAV files in
+The script expects 27 numbered normalized section WAV files (and ignores silence.wav) in
 remotion-composer/public/audio/normalized/. It uses ffprobe to measure them,
 adds the 0.7-second inter-section pauses used in the narration master, and
 updates the existing startSeconds/endSeconds values in pompeii-data.ts.
@@ -32,7 +32,7 @@ def duration(path):
 def main():
     if not AUDIO_DIR.exists():
         sys.exit(f"Missing audio folder: {AUDIO_DIR}")
-    files = sorted(AUDIO_DIR.glob("*.wav"), key=natural_key)
+    files = sorted((p for p in AUDIO_DIR.glob("*.wav") if re.match(r"^\\d{2}-", p.name)), key=natural_key)
     sections = json.loads(SCRIPT_FILE.read_text(encoding="utf-8"))["sections"]
     if len(files) != len(sections):
         names = "\n".join(p.name for p in files)
