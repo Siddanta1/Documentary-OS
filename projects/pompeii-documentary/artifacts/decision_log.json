@@ -157,6 +157,32 @@
       "user_visible": true,
       "user_approved": true,
       "confidence": 0.9
+    },
+    {
+      "decision_id": "d-007",
+      "stage": "script",
+      "category": "visual_accuracy_check",
+      "subject": "Eruption-date and ancient-DNA claims",
+      "options_considered": [
+        {
+          "option_id": "retain_with_context",
+          "label": "Retain approved narration with precise production context",
+          "score": 1,
+          "reason": "Primary research supports the script's broad summary, with a caveat that the 2026 radiometric result does not independently establish the calendar day."
+        },
+        {
+          "option_id": "rewrite_script",
+          "label": "Rewrite the approved narration",
+          "score": 0.2,
+          "reason": "Not necessary for the current draft; the nuance can be preserved in production graphics and source notes.",
+          "rejected_because": "User approved Draft 1.1 and requested that its wording be preserved."
+        }
+      ],
+      "selected": "retain_with_context",
+      "reason": "The 2026 geochronology paper's historical review favors 24 August while its radiometric age is 87 ± 13 CE; the 2024 ancient-DNA study does challenge some popular interpretations. Preserve the script and use the nuance in production.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.97
     }
   ]
 }
