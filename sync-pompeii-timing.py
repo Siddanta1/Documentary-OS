@@ -32,7 +32,7 @@ def duration(path):
 def main():
     if not AUDIO_DIR.exists():
         sys.exit(f"Missing audio folder: {AUDIO_DIR}")
-    files = sorted((p for p in AUDIO_DIR.glob("*.wav") if re.match(r"^\\d{2}-", p.name)), key=natural_key)
+    files = sorted((p for p in AUDIO_DIR.glob("*.wav") if re.match(r"^\d{2}-", p.name)), key=natural_key)
     sections = json.loads(SCRIPT_FILE.read_text(encoding="utf-8"))["sections"]
     if len(files) != len(sections):
         names = "\n".join(p.name for p in files)
