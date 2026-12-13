@@ -49,22 +49,21 @@ def main():
         cursor = end + (PAUSE if i < len(sections)-1 else 0.0)
 
     source = DATA_FILE.read_text(encoding="utf-8")
-    # Scene objects in the TypeScript array end with a comma after the closing brace.
-    # Match each complete object independently, then update its timing fields.
-    pattern = re.compile(r'(?ms)^  \\{\\n.*?^  \\},?$')
+    # Each scene is a flat object. Match its sectionId (not its scene id).
+    pattern = re.compile(r'(?ms)^  \{\n.*?^  \}')
     seen = set()
     def replace_scene(match):
         block = match.group(0)
-        id_match = re.search(r'"id":\\s*"([^"]+)"', block)
-        if not id_match:
+        section_match = re.search(r'"sectionId":\s*"([^"]+)"', block)
+        if not section_match:
             return block
-        scene_id = id_match.group(1)
-        if scene_id not in timings:
+        section_id = section_match.group(1)
+        if section_id not in timings:
             return block
-        start, end = timings[scene_id]
-        block = re.sub(r'"startSeconds":\\s*[0-9.]+', f'"startSeconds": {start:.6f}', block, count=1)
-        block = re.sub(r'"endSeconds":\\s*[0-9.]+', f'"endSeconds": {end:.6f}', block, count=1)
-        seen.add(scene_id)
+        start, end = timings[section_id]
+        block = re.sub(r'"startSeconds":\s*[0-9.]+', f'"startSeconds": {start:.6f}', block, count=1)
+        block = re.sub(r'"endSeconds":\s*[0-9.]+', f'"endSeconds": {end:.6f}', block, count=1)
+        seen.add(section_id)
         return block
     updated = pattern.sub(replace_scene, source)
     if len(seen) != len(sections):
